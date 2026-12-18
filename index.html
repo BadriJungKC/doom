@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DOOM | Clothing and Handmade Goods</title>
+<meta name="claude:search" content="DOOM is an online store for clothing, handmade goods, electronics, stationery and household items. Browse tees, hoodies, mugs, candles, earbuds, notebooks, lamps and more, filter by category and price, save favourites, fill a cart and check out as a guest. It also has About, Contact, FAQ and sign-in pages. The look is bold and colorful, with warm orange and yellow accents. It has light and dark modes.">
+<meta name="description" content="DOOM sells everyday clothing, handmade goods, electronics, stationery and household items. Simple pieces, made to last.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;600&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#FFFAF5;--bg2:#FFEFE0;--ink:#1B1B2F;--mute:#5F5F73;--line:#EBD9C6;--ac:#D1431B;--ac2:#FFC857;--ac3:#0F8B8D;--on:#fff;--ph:#F0F0EF;--ph2:#E3E3E1;--err:#B42318;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+html{height:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 120px)}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:600;margin:0}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(22px,3vw,28px);margin-bottom:24px}
+h3{font-size:16px;margin:12px 0 2px}
+p{margin:0 0 16px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px}
+.mu{color:var(--mute);font-size:14px}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-top:4px solid var(--ac);border-bottom:1px solid var(--line)}
+.hdin{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding:8px 16px}
+.logo{font-family:Bungee,Impact,"Arial Black",sans-serif;font-weight:400;letter-spacing:.04em;font-size:30px;line-height:1;color:var(--ac);text-shadow:2px 2px 0 var(--ac2);min-height:44px;display:inline-flex;align-items:center}
+.mn{display:flex;gap:4px 20px;color:var(--mute);font-size:15px}.ib.burger{display:none}.mn .onlym{display:none}
+.mn a{min-height:44px;display:inline-flex;align-items:center}.mn a:hover{color:var(--ink)}
+.search{position:relative;flex:1;min-width:200px;max-width:340px;margin-left:auto}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:44px;width:100%}
+input[type=radio],input[type=range]{min-height:0;padding:0;width:auto}
+.sug{position:absolute;top:100%;left:0;right:0;margin-top:4px;background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.08);overflow:hidden;z-index:40}
+.sug a,.sug p{display:flex;justify-content:space-between;align-items:center;min-height:44px;padding:0 12px;margin:0}
+.sug a:hover{background:var(--bg2)}
+.ib{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;gap:4px;background:none;border:0;color:inherit;cursor:pointer;font:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border-radius:8px;border:1px solid var(--ac);background:var(--ac);color:var(--on);font:inherit;font-weight:600;cursor:pointer;transition:opacity .2s}
+.btn:hover{opacity:.88}.btn.o{background:none;color:var(--ink);border-color:var(--line)}.btn.o:hover{border-color:var(--ink);opacity:1}
+.btn.w{width:100%}
+.hero{background:var(--bg2);border-bottom:4px solid var(--ac2)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:64px 16px}
+.hero p{color:var(--mute);max-width:46ch;margin-bottom:24px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sec{padding:64px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:32px 16px}
+.card{position:relative}
+.im{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.im svg{width:100%;height:100%;display:block}
+.tag{position:absolute;left:8px;top:8px;background:var(--ac);color:var(--on);font-size:13px;padding:0 8px;border-radius:4px}
+.pr{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.pr s{color:var(--mute);font-size:14px}
+.hrt{position:absolute;right:4px;top:4px;font-size:20px;background:var(--bg);border-radius:50%;border:1px solid var(--line);min-height:40px;min-width:40px}
+.qa{width:100%;margin-top:8px;min-height:44px}
+.cats a{display:flex;align-items:flex-end;aspect-ratio:16/9;padding:24px;border:2px solid transparent;border-radius:8px;background:#CFEDEA;color:#1B1B2F;font-size:22px;font-weight:600;transition:border-color .2s}.cats a:nth-child(2){background:#FFE0A3}.cats3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.cats a:nth-child(3){background:#DCD6F7}.cats a:nth-child(4){background:#FFD6E0}.cats a:nth-child(5){background:#D8EBCB}.cl{display:flex;align-items:center;min-height:44px;width:fit-content;text-decoration:underline}
+.cats a:hover{border-color:var(--ink)}
+.ben{background:var(--ac2);color:#1B1B2F}.ben .mu{color:#1B1B2F}
+.ben .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:32px 16px}
+.ben p{margin:0}.ben b{display:block}
+.bc{padding:20px 0 8px;color:var(--mute);font-size:14px}.bc a:hover{color:var(--ink);text-decoration:underline}
+.shop{display:grid;grid-template-columns:220px 1fr;gap:32px;padding-bottom:64px}
+.flt label,.lbl{display:block;margin:16px 0 4px;font-weight:600}
+.flt .opt{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:400;margin:0}
+.ftog{display:none}
+.pd{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:16px 0 64px}
+.pd ul{padding-left:18px;color:var(--mute);margin:24px 0}
+.qty{display:flex;align-items:center;gap:4px;margin:16px 0}.qty input{width:64px;text-align:center}
+.line{display:grid;grid-template-columns:72px 1fr auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.line .im{border-radius:6px}
+.two-col{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;padding-bottom:64px}
+.box{border:1px solid var(--line);border-radius:8px;padding:24px;background:var(--bg2);align-self:start}
+.sr{display:flex;justify-content:space-between;margin:8px 0}.sr.t{font-weight:600;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.er{color:var(--err);font-size:14px;margin:4px 0 0;min-height:0}
+.rad{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:8px;margin:8px 0;cursor:pointer}
+.rad b{font-weight:600}.rad span{display:block;color:var(--mute);font-size:14px}
+.rad input{margin-top:6px}
+.center{text-align:center;max-width:520px;margin:0 auto;padding:96px 16px}
+.ft{background:var(--bg2);color:var(--mute);border-top:4px solid var(--ac2);padding:32px 0;font-size:14px}.ft a:hover{color:var(--ac)}.ft a{display:inline-flex;align-items:center;min-height:44px}.rv{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:48px}.rv>div{border:1px solid var(--line);border-radius:8px;padding:16px}.rv p{margin:4px 0 0}.fq details{border-bottom:1px solid var(--line)}.fq summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.fq details p{color:var(--mute);margin:0 0 16px}textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 12px;width:100%}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:8px;opacity:0;pointer-events:none;transition:.2s;z-index:50;max-width:90vw}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:860px){
+.hero .wrap,.pd,.two-col{grid-template-columns:1fr;gap:24px}.hero .wrap{padding:40px 16px}
+.sec{padding:48px 0}.ben .wrap{grid-template-columns:1fr;gap:12px}
+.search{order:3;max-width:none;flex-basis:100%;margin:0}.mn{order:4;width:100%;display:none;flex-direction:column;border-top:1px solid var(--line);padding:8px 0}.mn.open{display:flex}.ib.burger{display:inline-flex;font-size:22px}.ib.hm{display:none}.mn .onlym{display:flex}
+.shop{grid-template-columns:1fr}
+.ftog{display:inline-flex;margin-bottom:16px}
+.flt{position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--bg);border-top:1px solid var(--line);padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px));max-height:80vh;overflow:auto;transform:translateY(105%);transition:transform .2s;box-shadow:0 -8px 24px rgba(0,0,0,.1)}
+.flt.open{transform:none}
+}
+:root[data-theme="dark"]{--bg:#17141A;--bg2:#221D27;--ink:#F5EDE4;--mute:#B8AEBD;--line:#3A3340;--ac:#FF7A4D;--ac2:#FFC857;--ac3:#3CC6C8;--on:#1B1B2F;--ph:#25282C;--ph2:#30343A;--err:#F97066;color-scheme:dark}.ban{background:#D1431B;color:#fff;text-align:center;padding:32px 16px}.bw{display:block;font-family:Bungee,Impact,"Arial Black",sans-serif;font-size:clamp(56px,16vw,150px);line-height:1;text-shadow:4px 4px 0 #FFC857}.ban p{margin:12px 0 0;font-weight:600}.join{background:var(--bg2);border-bottom:1px solid var(--line)}.join .wrap{display:flex;gap:16px 32px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:24px 16px}@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hd"><div class="hdin wrap">
+<button class="ib burger" data-act="burger" aria-label="Menu" aria-expanded="false" aria-controls="mn">☰</button><a class="logo" href="#home" aria-label="DOOM home">DOOM</a>
+<nav class="mn" id="mn" aria-label="Main"><a href="#home">Home</a><a href="#shop" data-act="cat" data-v="Clothing">Clothing</a><a href="#shop" data-act="cat" data-v="Handmade">Handmade</a><a href="#shop" data-act="cat" data-v="Electronics">Electronics</a><a href="#shop" data-act="cat" data-v="Stationery">Stationery</a><a href="#shop" data-act="cat" data-v="Household">Household</a><a href="#shop" data-act="cat" data-v="All">Shop all</a><a class="onlym" href="#account" id="acc2">Sign in</a></nav>
+<div class="search"><input id="q" type="search" placeholder="Search products" aria-label="Search products" autocomplete="off"><div id="sug" class="sug" hidden></div></div>
+<a class="ib" href="#shop" data-act="saved" aria-label="Saved items">♡ <span id="wc">0</span></a>
+<a class="ib" href="#cart" aria-label="Cart">Cart <span id="cc">0</span></a><a class="ib hm" href="#account" id="acc">Sign in</a><button class="ib" id="tg" data-act="theme" aria-label="Switch to dark mode" aria-pressed="false">◐</button>
+</div></header>
+<main id="app"></main>
+<footer class="ft"><div class="wrap"><nav class="row" style="gap:0 24px;margin-bottom:8px" aria-label="Footer"><a href="#about">About</a><a href="#contact">Contact</a><a href="#faq">FAQ</a><a href="#account">Account</a><a href="https://www.instagram.com/DoomBoomBoom" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@DooomBoomBoom" target="_blank" rel="noopener">TikTok</a></nav><p>doom1218@gmail.com, 01-6475863, Matatirtha</p><p>© 2026 DOOM. Clothing, handmade goods and more.</p><p class="mu" style="margin:0">This is a demo store. No real payments are taken.</p></div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+const $=s=>document.querySelector(s);
+const M=n=>"Rs "+n.toLocaleString("en-IN");
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const PT=[['#FFD9CC','#D1431B'],['#FFF0B8','#B77900'],['#CFEDEA','#0F8B8D'],['#DCD6F7','#5B4BB7'],['#FFD6E0','#D6336C'],['#D8EBCB','#4F8A2B']];const G={shirt:"M30 30L42 24Q50 32 58 24L70 30L82 48L72 54L68 48V98H32V48L28 54L18 48Z",pants:"M34 24H66L72 100H55L50 52L45 100H28Z",cap:"M24 72Q24 40 54 40Q80 40 80 72ZM70 68H94",mug:"M30 40H66V84Q66 96 54 96H42Q30 96 30 84ZM66 50H74Q84 50 84 62Q84 74 66 74",candle:"M38 56H62V98H38ZM50 30Q58 42 50 50Q42 42 50 30",bag:"M28 48H72L78 98H22ZM38 48V38Q38 26 50 26Q62 26 62 38V48",bowl:"M22 58H78Q76 92 50 92Q24 92 22 58ZM30 58Q50 30 70 58",phone:"M36 20H64Q68 20 68 24V100Q68 104 64 104H36Q32 104 32 100V24Q32 20 36 20ZM44 94H56",phones:"M26 80V62Q26 34 50 34Q74 34 74 62V80M22 62H32V88H22ZM68 62H78V88H68Z",plug:"M40 24V44M60 24V44M32 44H68V60Q68 76 50 76Q32 76 32 60ZM50 76V100",pen:"M62 24L76 38L40 90L24 96L28 80ZM56 30L70 44",book:"M28 28H72V98H28ZM36 40H64M36 52H64",box:"M24 50H76V96H24ZM24 50L34 36H66L76 50",lamp:"M36 30H64L72 64H28ZM50 64V90M36 94H64",jar:"M36 30H64V40H68V94Q68 98 64 98H36Q32 98 32 94V40H36Z"};
+const P=[
+["Everyday Tee","Clothing",1290,0,4.7,"shirt","Soft cotton tee with a relaxed, true-to-size fit."],
+["Heavyweight Hoodie","Clothing",3490,3990,4.8,"shirt","Thick brushed fleece hoodie that keeps its shape after many washes."],
+["Relaxed Trousers","Clothing",2790,0,4.6,"pants","Straight, easy trousers with deep pockets and a soft waistband."],
+["Boxy Overshirt","Clothing",3190,0,4.5,"shirt","A loose cotton overshirt. Wear it open or buttoned."],
+["Daily Cap","Clothing",890,0,4.4,"cap","Plain six-panel cap with an adjustable strap."],
+["Essential Shorts","Clothing",1590,0,4.5,"pants","Light cotton shorts for hot days. Knee length."],
+["Stoneware Mug","Handmade",990,0,4.9,"mug","Wheel-thrown mug with a matte glaze. Each one is slightly different."],
+["Soy Wax Candle","Handmade",790,990,4.7,"candle","Hand-poured soy candle with a cotton wick. Burns for about 30 hours."],
+["Woven Jute Basket","Handmade",1490,0,4.6,"bowl","Hand-woven basket for storage or laundry."],
+["Hand-stitched Tote","Handmade",1690,0,4.8,"bag","Sturdy canvas tote, stitched by hand with a long strap."],
+["Clay Planter","Handmade",1190,0,4.6,"bowl","Small terracotta planter for herbs and succulents."],
+["Beaded Keychain Set","Handmade",490,0,4.5,"bag","Set of three beaded keychains, made in small batches."],
+["Wireless Earbuds","Electronics",3990,4490,4.5,"phones","Wireless earbuds with a charging case and a comfortable fit."],
+["Slim Power Bank","Electronics",2490,0,4.4,"phone","Slim power bank for phones and earbuds. Easy to carry in a bag."],
+["Fast Charger and Cable","Electronics",1190,0,4.3,"plug","Fast wall charger with a 1 metre cable."],
+["Dotted Notebook","Stationery",490,0,4.7,"book","A5 notebook with dotted pages and a sturdy cover."],
+["Gel Pen Set","Stationery",390,0,4.6,"pen","Set of five smooth gel pens in black and blue."],
+["Desk Organiser","Stationery",1290,1490,4.5,"box","Wooden desk organiser for pens, notes and cards."],
+["Table Lamp","Household",2490,0,4.6,"lamp","Table lamp with a fabric shade and a warm light."],
+["Glass Storage Jars","Household",1390,0,4.7,"jar","Set of three glass jars with airtight lids for the kitchen."],
+["Cotton Towel Set","Household",1890,2290,4.6,"box","Soft cotton towel set for the bathroom. Dries quickly."]
+].map((a,i)=>({id:i+1,name:a[0],cat:a[1],price:a[2],old:a[3],r:a[4],g:a[5],d:a[6],sizes:a[1]=="Clothing"?["S","M","L","XL"]:["Standard"]}));
+function ld(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+function sv(){try{localStorage.setItem("doom-cart",JSON.stringify(cart));localStorage.setItem("doom-wish",JSON.stringify(wish))}catch(e){}}
+let cart=ld("doom-cart",[]),wish=ld("doom-wish",[]),S={cat:"All",max:4000,sort:"f",q:"",saved:false},PC=0,D="std",PM="cod",order=null;
+const DL={std:["Standard delivery","3 to 5 days",150],exp:["Express delivery","1 to 2 days",350],pick:["Store pickup","Ready in 24 hours",0]};
+const PY={cod:["Cash on delivery","Pay when your order arrives."],card:["Credit or debit card","Visa and Mastercard."],wal:["Digital wallet","eSewa or Khalti."]};
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2200)}
+const img=p=>`<svg viewBox="0 0 100 125" role="img" aria-label="${p.name}" preserveAspectRatio="xMidYMid slice"><rect width="100" height="125" fill="${PT[p.id%6][0]}"/><path d="${G[p.g]}" fill="${PT[p.id%6][1]}" stroke="${PT[p.id%6][1]}" stroke-width="2" stroke-linejoin="round"/></svg>`;
+const price=p=>p.old?`<b>${M(p.price)}</b> <s>${M(p.old)}</s>`:`<b>${M(p.price)}</b>`;
+const card=p=>`<article class="card"><a href="#product-${p.id}"><div class="im">${img(p)}${p.old?'<span class="tag">Sale</span>':""}</div><h3>${p.name}</h3></a><div class="pr">${price(p)} <span class="mu">★ ${p.r}</span></div><button class="ib hrt" data-act="wish" data-id="${p.id}" aria-label="Save ${p.name}" aria-pressed="${wish.includes(p.id)}">${wish.includes(p.id)?"♥":"♡"}</button><button class="btn o qa" data-act="quick" data-id="${p.id}">Quick add</button></article>`;
+function add(id,size,qty){const f=cart.find(c=>c.id==id&&c.size==size);f?f.qty+=qty:cart.push({id,size,qty});sv();upd();toast("Added to cart")}
+function upd(){$("#cc").textContent=cart.reduce((a,c)=>a+c.qty,0);$("#wc").textContent=wish.length}
+function calc(){const sub=cart.reduce((a,c)=>a+P[c.id-1].price*c.qty,0),disc=Math.round(sub*PC);const ship=D=="pick"?0:(D=="std"&&sub-disc>=5000?0:DL[D][2]);return{sub,disc,ship,total:sub-disc+ship}}
+const sumHtml=()=>{const c=calc();return `<div class="sr"><span>Subtotal</span><span>${M(c.sub)}</span></div>${c.disc?`<div class="sr"><span>Promo code</span><span>− ${M(c.disc)}</span></div>`:""}<div class="sr"><span>Delivery</span><span>${c.ship?M(c.ship):"Free"}</span></div><div class="sr t"><span>Total</span><span>${M(c.total)}</span></div>`};
+function vHome(){const top=[...P].sort((a,b)=>b.r-a.r).slice(0,4);return `<section class='ban'><div class='wrap'><span class='bw'>DOOM</span><p>Clothing, handmade goods, gadgets and home essentials.</p></div></section><section class="hero"><div class="wrap"><div><h1>Clothing and handmade goods, made to last.</h1><p>Plain everyday pieces and objects shaped by hand. Nothing loud, nothing extra.</p><div class="row"><a class="btn" href="#shop" data-act="cat" data-v="Clothing">Shop clothing</a><a class="btn o" href="#shop" data-act="cat" data-v="Handmade">Shop handmade</a></div></div><div class="two"><div class="im">${img(P[1])}</div><div class="im">${img(P[6])}</div></div></div></section>
+<section class="ben"><div class="wrap"><p><b>Free delivery over Rs 5,000</b><span class="mu">On standard delivery.</span></p><p><b>7-day returns</b><span class="mu">Changed your mind? Send it back.</span></p><p><b>Pay on delivery</b><span class="mu">Or use card or wallet.</span></p></div></section>
+${USER?`<section class='wrap' style='padding:32px 16px 0'><h2 style='margin:0'>Welcome back, ${esc(USER.name.split(' ')[0])}</h2></section>`:`<section class='join'><div class='wrap'><div><h2 style='margin:0 0 4px'>Join DOOM</h2><p style='margin:0'>Create a free account to save your favourites and check out faster.</p></div><div class='row'><a class='btn' href='#account' data-act='mode' data-v='up'>Sign up</a><a class='btn o' href='#account' data-act='mode' data-v='in'>Sign in</a></div></div></section>`}<section class="sec wrap"><h2>Shop by category</h2><div class="cats3 cats"><a href="#shop" data-act="cat" data-v="Clothing">Clothing</a><a href="#shop" data-act="cat" data-v="Handmade">Handmade</a><a href="#shop" data-act="cat" data-v="Electronics">Electronics</a><a href="#shop" data-act="cat" data-v="Stationery">Stationery</a><a href="#shop" data-act="cat" data-v="Household">Household</a></div></section>
+<section class="sec wrap" style="padding-top:0"><h2>Best sellers</h2><div class="grid">${top.map(card).join("")}</div></section>`}
+function list(){let l=P.filter(p=>(S.cat=="All"||p.cat==S.cat)&&p.price<=S.max&&(!S.q||p.name.toLowerCase().includes(S.q.toLowerCase()))&&(!S.saved||wish.includes(p.id)));if(S.sort=="a")l.sort((a,b)=>a.price-b.price);if(S.sort=="d")l.sort((a,b)=>b.price-a.price);if(S.sort=="r")l.sort((a,b)=>b.r-a.r);return l}
+function grid(){const l=list();$("#cnt").textContent=l.length+(l.length==1?" product":" products");$("#grid").innerHTML=l.length?l.map(card).join(""):`<p style="grid-column:1/-1">${S.saved?"You haven’t saved anything yet. Tap the heart on a product to save it.":"No products match. Clear the filters to see everything."} <a class="btn o" href="#shop" data-act="clr" style="margin-left:8px">Clear filters</a></p>`}
+function vShop(){const t=S.saved?"Saved items":S.cat=="All"?"Shop all":S.cat;return `<div class="wrap"><nav class="bc" aria-label="Breadcrumb"><a href="#home">Home</a> / ${t}</nav><h1 style="font-size:32px;margin-bottom:24px">${t}</h1><div class="shop"><aside id="flt" class="flt" aria-label="Filters"><span class="lbl" style="margin-top:0">Category</span>${["All","Clothing","Handmade","Electronics","Stationery","Household"].map(c=>`<label class="opt"><input type="radio" name="c" value="${c}" ${S.cat==c?"checked":""}> ${c}</label>`).join("")}<label for="mx">Max price: <span id="mxv">${M(S.max)}</span></label><input id="mx" type="range" min="400" max="4000" step="100" value="${S.max}" style="width:100%"><label for="so">Sort by</label><select id="so"><option value="f">Featured</option><option value="a">Price, low to high</option><option value="d">Price, high to low</option><option value="r">Top rated</option></select><div class="row" style="margin-top:16px"><a class="btn o" href="#shop" data-act="clr">Clear</a><button class="btn" data-act="ftog">Show results</button></div></aside><div><button class="btn o ftog" data-act="ftog">Filters and sort</button><p class="mu" id="cnt" aria-live="polite"></p><div class="grid" id="grid"></div></div></div></div>`}
+function vProd(id){const p=P[id-1];if(!p)return v404();const rel=P.filter(x=>x.cat==p.cat&&x.id!=id).slice(0,4);return `<div class="wrap"><nav class="bc" aria-label="Breadcrumb"><a href="#home">Home</a> / <a href="#shop" data-act="cat" data-v="${p.cat}">${p.cat}</a> / ${p.name}</nav><div class="pd"><div class="im">${img(p)}${p.old?'<span class="tag">Sale</span>':""}</div><div><h1 style="font-size:32px">${p.name}</h1><p class="mu">★ ${p.r} rating</p><p class="pr" style="font-size:22px">${price(p)}</p><p>${p.d}</p><label class="lbl" for="sz">${p.cat=="Clothing"?"Size":"Option"}</label><select id="sz">${p.sizes.map(s=>`<option ${s=="M"?"selected":""}>${s}</option>`).join("")}</select><div class="qty"><button class="btn o" style="padding:0;width:44px" data-act="qm" aria-label="Decrease quantity">−</button><input id="qt" type="number" min="1" max="20" value="1" aria-label="Quantity"><button class="btn o" style="padding:0;width:44px" data-act="qp" aria-label="Increase quantity">+</button></div><div class="row"><button class="btn" style="flex:1" data-act="addp" data-id="${id}">Add to cart</button><button class="btn o" style="flex:1" data-act="buy" data-id="${id}">Buy now</button><button class="ib hrt" style="position:static" data-act="wish" data-id="${id}" aria-label="Save ${p.name}" aria-pressed="${wish.includes(id)}">${wish.includes(id)?"♥":"♡"}</button></div><ul><li>In stock. Delivery in 3 to 5 days.</li><li>Free delivery on orders over Rs 5,000.</li><li>Return it within 7 days.</li></ul></div></div><h2>Reviews</h2><p class='mu'>★ ${p.r} average. These are sample reviews.</p><div class='rv'><div><b>Anisha</b><p>★★★★★ Feels well made and arrived on time.</p></div><div><b>Rohan</b><p>★★★★☆ Good quality for the price. Looks like the photo.</p></div><div><b>Sita</b><p>★★★★★ Simple and neat. I ordered a second one.</p></div></div><h2>You may also like</h2><div class="grid" style="padding-bottom:64px">${rel.map(card).join("")}</div></div>`}
+function vCart(){if(!cart.length)return `<div class="center"><h1 style="font-size:32px;margin-bottom:16px">Your cart is empty</h1><p class="mu">Add something you like and it will show up here.</p><a class="btn" href="#shop" data-act="cat" data-v="All">Start shopping</a></div>`;return `<div class="wrap"><h1 style="font-size:32px;margin:32px 0 16px">Your cart</h1><div class="two-col"><div>${cart.map((c,i)=>{const p=P[c.id-1];return `<div class="line"><div class="im">${img(p)}</div><div><a href="#product-${p.id}"><b>${p.name}</b></a><p class="mu" style="margin:0">${p.cat=="Clothing"?"Size "+c.size+" · ":""}${M(p.price)} each</p><div class="row" style="align-items:center;gap:4px"><button class="ib" data-act="dec" data-i="${i}" aria-label="Decrease quantity">−</button><span>${c.qty}</span><button class="ib" data-act="inc" data-i="${i}" aria-label="Increase quantity">+</button><button class="ib mu" data-act="rm" data-i="${i}">Remove</button></div></div><b>${M(p.price*c.qty)}</b></div>`}).join("")}</div><div class="box"><h2 style="font-size:20px;margin-bottom:16px">Order summary</h2>${sumHtml()}<label class="lbl" for="pc">Promo code</label><div class="row" style="flex-wrap:nowrap"><input id="pc" placeholder="Try DOOM10"><button class="btn o" data-act="promo">Apply</button></div><p class="mu" style="margin:16px 0">Delivery is chosen at checkout.</p><a class="btn w" href="#checkout">Go to checkout</a></div></div></div>`}
+const fld=(id,l,t,ac)=>`<label class="lbl" for="${id}">${l}</label><input id="${id}" name="${id}" type="${t}" autocomplete="${ac}"><p class="er" id="e-${id}"></p>`;
+function vCheck(){return `<div class="wrap"><nav class="bc"><a href="#cart">Cart</a> / Checkout</nav><h1 style="font-size:32px;margin-bottom:24px">Checkout</h1><div class="two-col"><form id="cf" novalidate><h2 style="font-size:20px;margin-bottom:0">Contact and address</h2>${fld("name","Full name","text","name")}${fld("email","Email","email","email")}${fld("phone","Phone","tel","tel")}${fld("address","Street address","text","street-address")}${fld("city","City","text","address-level2")}<h2 style="font-size:20px;margin:32px 0 8px">Delivery</h2>${Object.keys(DL).map(k=>`<label class="rad"><input type="radio" name="dl" value="${k}" ${D==k?"checked":""}><div><b>${DL[k][0]}</b><span>${DL[k][1]} · ${DL[k][2]?M(DL[k][2]):"Free"}</span></div></label>`).join("")}<h2 style="font-size:20px;margin:32px 0 8px">Payment</h2>${Object.keys(PY).map(k=>`<label class="rad"><input type="radio" name="pm" value="${k}" ${PM==k?"checked":""}><div><b>${PY[k][0]}</b><span>${PY[k][1]}</span></div></label>`).join("")}<p class="mu" style="margin-top:16px">This is a demo store. No real payment is taken.</p><button class="btn w" type="submit">Place order</button></form><div class="box"><h2 style="font-size:20px;margin-bottom:16px">Order summary</h2>${cart.map(c=>{const p=P[c.id-1];return `<div class="sr"><span>${p.name} × ${c.qty}</span><span>${M(p.price*c.qty)}</span></div>`}).join("")}<div id="sum" style="border-top:1px solid var(--line);margin-top:12px;padding-top:4px">${sumHtml()}</div></div></div></div>`}
+function vDone(){if(!order)return vHome();return `<div class="center"><h1 style="font-size:32px;margin-bottom:16px">Thank you, ${esc(order.name)}</h1><p>Your order <b>${order.no}</b> is placed. A confirmation will go to ${esc(order.email)}.</p><p class="mu">Total ${M(order.total)}. Expected delivery: ${order.eta}.</p><a class="btn" href="#home">Continue shopping</a></div>`}
+let AM='in';
+const pg=(t,b)=>`<div class='wrap' style='max-width:760px'><nav class='bc' aria-label='Breadcrumb'><a href='#home'>Home</a> / ${t}</nav><h1 style='font-size:32px;margin:0 0 24px'>${t}</h1>${b}<div style='height:64px'></div></div>`;
+const vAbout=()=>pg('About DOOM',`<p>DOOM started with one idea: buy fewer things and keep them longer. We make plain clothing and work with small makers who shape home goods by hand.</p><p>Our clothes use soft, sturdy fabrics and simple cuts that do not go out of style. Our handmade pieces come from small workshops, so each one is a little different. That is part of the point.</p><p class='mu'>We keep our range small on purpose. If something is not worth owning for years, we do not sell it.</p><a class='btn' href='#shop' data-act='cat' data-v='All'>Shop all</a>`);
+const vContact=()=>`<div class='wrap'><nav class='bc' aria-label='Breadcrumb'><a href='#home'>Home</a> / Contact</nav><h1 style='font-size:32px;margin-bottom:24px'>Contact us</h1><div class='two-col'><form id='ct' novalidate>${fld('cname','Name','text','name')}${fld('cemail','Email','email','email')}<label class='lbl' for='cmsg'>Message</label><textarea id='cmsg' rows='5'></textarea><p class='er' id='e-cmsg'></p><button class='btn' type='submit' style='margin-top:8px'>Send message</button></form><div class='box'><h2 style='font-size:20px;margin-bottom:16px'>Customer care</h2><p style='margin-bottom:8px'><b>Email</b><a class='cl' href='mailto:doom1218@gmail.com'>doom1218@gmail.com</a></p><p style='margin-bottom:8px'><b>Phone</b><a class='cl' href='tel:016475863'>01-6475863</a></p><p style='margin-bottom:8px'><b>Location</b><br>Matatirtha</p><p style='margin-bottom:16px'><b>Follow us</b><a class='cl' href='https://www.instagram.com/DoomBoomBoom' target='_blank' rel='noopener'>Instagram: DoomBoomBoom</a><a class='cl' href='https://www.tiktok.com/@DooomBoomBoom' target='_blank' rel='noopener'>TikTok: DooomBoomBoom</a></p><p class='mu'>Open Monday to Saturday, 10am to 6pm. We reply within 2 days.</p><p class='mu' style='margin:0'>Want a quick answer? Read the <a href='#faq' style='text-decoration:underline'>FAQ</a>.</p></div></div></div>`;
+const FQ=[['How long does delivery take?','Standard delivery takes 3 to 5 days and express takes 1 to 2 days. Store pickup is ready in 24 hours.'],['Is delivery free?','Standard delivery is free on orders over Rs 5,000. Otherwise it costs Rs 150. Express costs Rs 350.'],['How do returns work?','You can return unused items within 7 days. Contact us with your order number and we will arrange it.'],['Which payment methods can I use?','Cash on delivery, credit or debit card, and digital wallets like eSewa and Khalti.'],['How do I find my size?','Our clothing fits true to size. If you are between sizes, pick the bigger one for a relaxed fit.'],['Why does a handmade item look different from the photo?','Each piece is made by hand, so color, shape and finish can change slightly. That is normal.'],['Do you have a promo code?','Try DOOM10 in the cart for 10% off.']];
+const vFaq=()=>pg('Frequently asked questions',`<div class='fq'>${FQ.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}</div><p style='margin-top:24px'>Still need help? <a href='#contact' style='text-decoration:underline'>Contact us</a>.</p>`);
+const vAcct=()=>{if(USER)return pg('Your account',`<p>Signed in as <b>${esc(USER.name)}</b> (${esc(USER.email)}).</p><button class='btn o' data-act='logout'>Sign out</button>`);const up=AM=='up';return pg(up?'Create account':'Sign in',`<p class='mu'>An account is optional. You can always check out as a guest.</p><form id='lf' novalidate style='max-width:420px'>${up?fld('rname','Name','text','name'):''}${fld('lemail','Email','email','email')}${fld('lpass','Password','password',up?'new-password':'current-password')}<button class='btn w' type='submit' style='margin-top:8px'>${up?'Create account':'Sign in'}</button></form><p style='margin-top:16px'>${up?'Already have an account?':'New to DOOM?'} <button class='ib' style='text-decoration:underline;display:inline' data-act='am'>${up?'Sign in':'Create an account'}</button></p><p class='mu'>Accounts are saved only in this browser. This is a demo, not a real account system.</p>`)};
+const v404=()=>`<div class="center"><h1 style="font-size:32px;margin-bottom:16px">Page not found</h1><p class="mu">The page you wanted does not exist.</p><a class="btn" href="#home">Back to home</a></div>`;
+function render(){const h=(location.hash||"#home").slice(1),m=h.match(/^product-(\d+)$/);let v,t="DOOM | Clothing and Handmade Goods";
+if(h=="home")v=vHome();else if(h=="shop"){v=vShop();t="Shop | DOOM"}else if(m){v=vProd(+m[1]);t=(P[m[1]-1]?P[m[1]-1].name:"Not found")+" | DOOM"}else if(h=="cart"){v=vCart();t="Cart | DOOM"}else if(h=="checkout"){if(!cart.length){location.hash="#cart";return}v=vCheck();t="Checkout | DOOM"}else if(h=="confirmed"){v=vDone();t="Order placed | DOOM"}else if(h=="about"){v=vAbout();t="About | DOOM"}else if(h=="contact"){v=vContact();t="Contact | DOOM"}else if(h=="faq"){v=vFaq();t="FAQ | DOOM"}else if(h=="account"){v=vAcct();t="Account | DOOM"}else v=v404();
+$("#app").innerHTML=v;document.title=t;if(h=="shop"){$("#so").value=S.sort;grid()}upd();scrollTo(0,0)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act,id=+b.dataset.id,i=+b.dataset.i;
+if(a=="cat"||a=="saved"||a=="clr"){if(a=="cat"){S.cat=b.dataset.v;S.saved=false}if(a=="saved"){S.saved=true;S.cat="All"}if(a=="clr"){S={cat:"All",max:4000,sort:"f",q:"",saved:false};$("#q").value=""}if(location.hash=="#shop")render()}
+else if(a=="quick"){const p=P[id-1];add(id,p.sizes[1]||p.sizes[0],1)}
+else if(a=="wish"){const k=wish.indexOf(id);k<0?wish.push(id):wish.splice(k,1);sv();upd();b.textContent=k<0?"♥":"♡";b.setAttribute("aria-pressed",k<0);toast(k<0?"Saved":"Removed from saved");if(S.saved&&location.hash=="#shop")grid()}
+else if(a=="addp"||a=="buy"){add(id,$("#sz").value,Math.min(20,Math.max(1,+$("#qt").value||1)));if(a=="buy")location.hash="#checkout"}
+else if(a=="qp"||a=="qm"){const q=$("#qt");q.value=Math.min(20,Math.max(1,(+q.value||1)+(a=="qp"?1:-1)))}
+else if(a=="inc"){cart[i].qty=Math.min(20,cart[i].qty+1);sv();render()}
+else if(a=="dec"){cart[i].qty=Math.max(1,cart[i].qty-1);sv();render()}
+else if(a=="rm"){cart.splice(i,1);sv();render();toast("Item removed")}
+else if(a=="promo"){if($("#pc").value.trim().toUpperCase()=="DOOM10"){PC=.1;render();toast("Promo applied: 10% off")}else toast("That code isn’t valid. Try DOOM10.")}
+else if(a=="ftog"){$("#flt").classList.toggle("open")}else if(a=="am"){AM=AM=='in'?'up':'in';render()}else if(a=="mode"){AM=b.dataset.v;if(location.hash=="#account")render()}else if(a=="theme"){TH=TH=="dark"?"light":"dark";setTheme(TH,true)}else if(a=="burger"){const n=$("#mn").classList.toggle("open");b.setAttribute("aria-expanded",n)}else if(a=="logout"){USER=null;saveU();authUi();render();toast("Signed out")}});
+document.addEventListener("input",e=>{const t=e.target;
+if(t.id=="q"){const v=t.value.trim().toLowerCase(),s=$("#sug");if(!v){s.hidden=true;return}const r=P.filter(p=>p.name.toLowerCase().includes(v)).slice(0,5);s.innerHTML=r.length?r.map(p=>`<a href="#product-${p.id}"><span>${p.name}</span><span class="mu">${M(p.price)}</span></a>`).join(""):'<p class="mu">No products found</p>';s.hidden=false}
+else if(t.id=="mx"){S.max=+t.value;$("#mxv").textContent=M(S.max);grid()}});
+document.addEventListener("change",e=>{const t=e.target;
+if(t.name=="c"){S.cat=t.value;S.saved=false;$("#app").querySelector("h1").textContent=S.cat=="All"?"Shop all":S.cat;grid()}
+else if(t.id=="so"){S.sort=t.value;grid()}
+else if(t.name=="dl"){D=t.value;$("#sum").innerHTML=sumHtml()}
+else if(t.name=="pm"){PM=t.value}});
+document.addEventListener("keydown",e=>{if(e.target.id=="q"&&e.key=="Enter"){S.q=e.target.value.trim();S.cat="All";S.saved=false;$("#sug").hidden=true;location.hash=="#shop"?render():location.hash="#shop"}if(e.key=="Escape")$("#sug").hidden=true});
+function chk(R){let ok=true,first;for(const k in R){const[g,m]=R[k];$('#e-'+k).textContent=g?'':m;$('#'+k).setAttribute('aria-invalid',!g);if(!g&&ok){ok=false;first=k}}if(!ok){$('#'+first).focus();toast('Please fix the highlighted fields.')}return ok}
+document.addEventListener('submit',e=>{const f=e.target,em=x=>x.indexOf('@')>0&&x.lastIndexOf('.')>x.indexOf('@')+1&&x.length>5,g=id=>$('#'+id).value.trim();
+if(f.id=='ct'){e.preventDefault();if(chk({cname:[g('cname').length>1,'Please enter your name.'],cemail:[em(g('cemail')),'Please enter a valid email, like name@example.com.'],cmsg:[g('cmsg').length>9,'Please write at least 10 characters.']})){f.reset();toast('Message sent. We reply within 2 days.')}return}
+if(f.id=='lf'){e.preventDefault();const Q={lemail:[em(g('lemail')),'Please enter a valid email, like name@example.com.'],lpass:[g('lpass').length>=6,'Your password needs at least 6 characters.']};if(AM=='up')Q.rname=[g('rname').length>1,'Please enter your name.'];if(chk(Q))doAuth(g('lemail').toLowerCase(),g('lpass'),AM=='up'?g('rname'):'');return}
+if(f.id!='cf')return;e.preventDefault();const v=id=>$('#'+id).value.trim();
+const R={name:[v("name").length>1,"Please enter your full name."],email:[/^\S+@\S+\.\S+$/.test(v("email")),"Please enter a valid email, like name@example.com."],phone:[v("phone").replace(/\D/g,"").length>=9,"Please enter a phone number with at least 9 digits."],address:[v("address").length>4,"Please enter your street address."],city:[v("city").length>1,"Please enter your city."]};
+let ok=true,first;for(const k in R){const[g,m]=R[k];$("#e-"+k).textContent=g?"":m;$("#"+k).setAttribute("aria-invalid",!g);if(!g&&ok){ok=false;first=k}}
+if(!ok){$("#"+first).focus();toast("Please fix the highlighted fields.");return}
+order={no:"DOOM-"+Math.floor(100000+Math.random()*900000),name:v("name"),email:v("email"),total:calc().total,eta:DL[D][1].toLowerCase()};cart=[];PC=0;sv();location.hash="#confirmed"});
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))$("#sug").hidden=true});
+addEventListener("hashchange",()=>{closeMenu();$("#sug").hidden=true;render()});
+const closeMenu=()=>{$("#mn").classList.remove("open");$(".burger").setAttribute("aria-expanded","false")};
+document.addEventListener("click",e=>{if(e.target.closest("#mn a"))closeMenu()});
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let USER=ld("doom-user",null),TH=ld("doom-theme","light");if(TH!="dark")TH="light";
+const saveU=()=>lsSet("doom-user",USER);
+function setTheme(t,s){document.documentElement.setAttribute("data-theme",t);const b=$("#tg");b.setAttribute("aria-pressed",t=="dark");b.setAttribute("aria-label",t=="dark"?"Switch to light mode":"Switch to dark mode");if(s)lsSet("doom-theme",t)}
+setTheme(TH);
+new MutationObserver(()=>{if(document.documentElement.getAttribute("data-theme")!=TH)setTheme(TH)}).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+function authUi(){const f=USER?USER.name.split(' ')[0]:'';$('#acc').textContent=USER?'Hi, '+f:'Sign in';$('#acc2').textContent=USER?'Account ('+f+')':'Sign in'}
+authUi();
+async function hp(e,p){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(e+':'+p));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(x){return btoa(unescape(encodeURIComponent(e+':'+p)))}}
+async function doAuth(em,pw,name){const U=ld('doom-users',[]),h=await hp(em,pw);
+if(AM=='up'){if(U.some(u=>u.email==em)){$('#e-lemail').textContent='An account with this email already exists. Try signing in.';return}U.push({name,email:em,h});lsSet('doom-users',U);USER={name,email:em}}
+else{const u=U.find(u=>u.email==em&&u.h==h);if(!u){$('#e-lpass').textContent='Email or password is not correct.';return}USER={name:u.name,email:em}}
+saveU();authUi();toast(AM=='up'?'Welcome to DOOM, '+USER.name:'Signed in');AM='in';location.hash='#home'}
+render();
+</script>
+</body>
+</html>
